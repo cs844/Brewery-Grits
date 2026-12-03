@@ -3442,25 +3442,30 @@ button {
   }
 
   .sim-metrics-grid {
-    grid-template-columns: 1fr 1fr !important;
+    grid-template-columns: repeat(2, 1fr) !important;
     gap: 10px !important;
   }
 
   .sim-metric-box {
-    padding: 12px 10px !important;
-    border-radius: 12px !important;
+    padding: 14px 10px !important;
+    border-radius: 14px !important;
+    text-align: center !important;
   }
 
   .metric-val {
     font-size: 20px !important;
+    line-height: 1.15 !important;
   }
 
   .metric-title {
     font-size: 8.5px !important;
+    letter-spacing: 0.08em !important;
+    line-height: 1.3 !important;
   }
 
   .metric-sub {
     font-size: 10px !important;
+    line-height: 1.3 !important;
   }
 
   /* Sample Dispatch Ticket Banner */
@@ -3637,6 +3642,44 @@ button {
     font-size: 13px !important;
   }
 
+  /* Compact Commercial Packaging Cards (Mobile Only) */
+  .packaging-section {
+    padding: 32px 14px !important;
+  }
+
+  .packaging-section .section-head {
+    margin-bottom: 16px !important;
+  }
+
+  .packaging-section .grid-3 {
+    gap: 12px !important;
+  }
+
+  .packaging-section .fresh-card {
+    padding: 18px 16px !important;
+    border-radius: 16px !important;
+  }
+
+  .packaging-section .card-icon {
+    width: 42px !important;
+    height: 42px !important;
+    font-size: 20px !important;
+    border-radius: 11px !important;
+    margin-bottom: 10px !important;
+  }
+
+  .packaging-section .fresh-card h3 {
+    font-size: 17px !important;
+    margin-bottom: 6px !important;
+    line-height: 1.25 !important;
+  }
+
+  .packaging-section .fresh-card p {
+    font-size: 13px !important;
+    line-height: 1.48 !important;
+    margin-bottom: 0 !important;
+  }
+
   /* Spec Tabs & Table */
   .spec-tabs {
     gap: 6px !important;
@@ -3783,8 +3826,25 @@ button {
   }
 
   .sim-metrics-grid {
-    grid-template-columns: 1fr !important;
+    grid-template-columns: repeat(2, 1fr) !important;
     gap: 8px !important;
+  }
+
+  .sim-metric-box {
+    padding: 12px 8px !important;
+  }
+
+  .metric-val {
+    font-size: 17px !important;
+  }
+
+  .metric-title {
+    font-size: 8px !important;
+    letter-spacing: 0.06em !important;
+  }
+
+  .metric-sub {
+    font-size: 9.5px !important;
   }
 
   .interactive-simulator-card {
